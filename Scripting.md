@@ -11,9 +11,11 @@ to generate lines of script code based on SciJava events.
 The following languages are available as core SciJava scripting plugins:
 * [Beanshell](https://github.com/scijava/scripting-beanshell)
 * [Clojure](https://github.com/scijava/scripting-clojure)
+* [Groovy](https://github.com/scijava/scripting-groovy)
 * [Java](https://github.com/scijava/scripting-java)
 * [Javascript](https://github.com/scijava/scripting-javascript)
 * [JRuby](https://github.com/scijava/scripting-jruby)
 * [Jython](https://github.com/scijava/scripting-jython)
+* [MATLAB](https://github.com/scijava/scripting-matlab)
 * [R](https://github.com/scijava/scripting-r) __[NOT YET FUNCTIONAL!]__
 * [Scala](https://github.com/scijava/scripting-scala)
