@@ -17,5 +17,5 @@ The following languages are available as core SciJava scripting plugins:
 * [JRuby](https://github.com/scijava/scripting-jruby)
 * [Jython](https://github.com/scijava/scripting-jython)
 * [MATLAB](https://github.com/scijava/scripting-matlab)
-* [R](https://github.com/scijava/scripting-r) __[NOT YET FUNCTIONAL!]__
-* [Scala](https://github.com/scijava/scripting-scala)
+* [Renjin](https://github.com/scijava/scripting-renjin)
+* [Scala](https://github.com/scijava/scripting-scala) __[NOT YET FUNCTIONAL!]__
